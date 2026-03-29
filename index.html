@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Fixed Menu</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-nav" id="siteNav">
+    <nav class="nav-container">
+      <a class="brand" href="#home">MySite</a>
+      <ul class="menu">
+        <li><a href="#home" class="menu-item">Home</a></li>
+        <li><a href="#about" class="menu-item">About</a></li>
+        <li><a href="#services" class="menu-item">Services</a></li>
+        <li><a href="#contact" class="menu-item">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <div class="section-content">
+        <p class="eyebrow">Welcome</p>
+        <h1>Interactive Fixed Navigation</h1>
+        <p>
+          Scroll the page to watch the navigation change its background and text styling.
+          Hover over any menu item to see a more playful interactive state.
+        </p>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="section-content">
+        <p class="eyebrow">About</p>
+        <h2>Built To Stay Visible</h2>
+        <p>
+          This menu stays fixed at the top of the page, making navigation easy from
+          any section while keeping the visual feedback clear and responsive.
+        </p>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="section-content">
+        <p class="eyebrow">Services</p>
+        <h2>Styled With CSS And Motion</h2>
+        <p>
+          The design uses smooth transitions, hover highlights, and a distinct scrolled
+          appearance to make the navigation feel alive without being distracting.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-content">
+        <p class="eyebrow">Contact</p>
+        <h2>JavaScript-Powered Interactivity</h2>
+        <p>
+          JavaScript updates the navigation on scroll and adds extra hover classes so
+          the menu responds naturally to user interaction.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <div class="bg-orb orb-one" aria-hidden="true"></div>
+  <div class="bg-orb orb-two" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
